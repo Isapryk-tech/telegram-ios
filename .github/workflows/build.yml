@@ -16,7 +16,7 @@ jobs:
           submodules: 'recursive'
           fetch-depth: '0'
 
-           - name: Set active Xcode path
+      - name: Set active Xcode path
         run: |
           ls /Applications | grep Xcode
           xcodebuild -version
